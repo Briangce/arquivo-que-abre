@@ -1,0 +1,20 @@
+name: Solicitar edição digital
+description: Comece o pedido do e-book sem colocar dados privados no formulário.
+title: Pedido do e-book Arquivo que abre
+body:
+  - type: dropdown
+    id: opcao
+    attributes:
+      label: Edição
+      options:
+        - Individual — R$79
+        - Organização com até 10 leitores — R$399
+    validations:
+      required: true
+  - type: input
+    id: identificador
+    attributes:
+      label: Identificador público do leitor ou da organização
+      description: Não informe telefone, e-mail privado ou dados de pagamento.
+    validations:
+      required: true
