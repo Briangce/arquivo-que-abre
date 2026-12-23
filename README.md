@@ -13,4 +13,4 @@ O pacote inclui o guia de oito capítulos em PDF e EPUB, um inventário em CSV e
 - **R$79** para um leitor.
 - **R$399** para circulação interna em uma organização, até dez leitores.
 
-[Solicitar a edição digital](https://github.com/Briangce/arquivo-que-abre/issues/new?template=livro.yml). Informe apenas um identificador público e a opção escolhida. O preço e a entrega são confirmados em particular antes de enviar os arquivos.
+[Comprar por R$ 79](https://turno.workspace-de-3328.chatgpt.site/loja/arquivo-que-abre). O pagamento e a entrega são feitos por e-mail. Para outras licenças ou dúvidas, [abra uma solicitação pública](https://github.com/Briangce/arquivo-que-abre/issues/new?template=livro.yml), sem dados pessoais.
